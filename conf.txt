@@ -1,0 +1,12 @@
+receptor = 6RLY.pdbqt
+ligand = Ligand.pdbqt
+
+center_x = 0.511
+center_y = -2.079
+center_z = 0.785
+
+size_x = 15
+size_y = 15
+size_z = 15
+
+exhaustiveness = 8
